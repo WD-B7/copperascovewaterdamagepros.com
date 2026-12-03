@@ -1,0 +1,1 @@
+(function(){var n=document.querySelector('.nav'),b=document.querySelector('.burger');if(!n||!b)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});window.addEventListener('resize',function(){if(window.innerWidth>900){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
